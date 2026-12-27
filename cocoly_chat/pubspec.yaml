@@ -1,0 +1,53 @@
+name: cocoly_chat
+description: "Native Cocoly chat and audio calling for Flutter apps."
+version: 0.0.1
+homepage: https://usecocoly.app
+
+environment:
+  sdk: ^3.10.4
+  flutter: ">=3.38.0"
+
+dependencies:
+  audioplayers: ^6.7.1
+  country_code_picker: ^3.4.1
+  emoji_picker_flutter: ^4.4.0
+  file_picker: ^11.0.3
+  flutter:
+    sdk: flutter
+  flutter_secure_storage: ^10.3.4
+  flutter_svg: ^2.3.0
+  intl: ^0.20.3
+  livekit_client: ^2.16.0
+  path_provider: ^2.1.6
+  phone_numbers_parser: ^9.2.6
+  phosphoricons_flutter: ^1.1.1
+  record: ^6.2.1
+  timezone: ^0.11.2
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  shared_preferences: ^2.5.5
+
+flutter:
+  assets:
+    - assets/logo.png
+    - assets/icons/
+    - assets/sounds/
+  fonts:
+    - family: Figtree
+      fonts:
+        - asset: assets/fonts/Figtree-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Figtree-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Figtree-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Figtree-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Figtree-ExtraBold.ttf
+          weight: 800
+        - asset: assets/fonts/Figtree-Black.ttf
+          weight: 900
